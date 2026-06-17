@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Crumbl Cookies Canada</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;family=DM+Sans:ital,wght@0,400..1000;1,400..1000&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@100..900&amp;family=DM+Sans:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-container": "#c0dbbc",
+                        "surface-tinted": "#FFF0F4",
+                        "tertiary": "#4d644b",
+                        "accent-warm": "#C2185B",
+                        "secondary": "#5f5e5e",
+                        "tertiary-fixed-dim": "#b3ceaf",
+                        "primary": "#7a545f",
+                        "outline-variant": "#d3c2c5",
+                        "primary-fixed": "#ffd9e2",
+                        "text-on-pink": "#7B1040",
+                        "office-slate": "#EEF2F6",
+                        "surface-variant": "#e9e0e1",
+                        "inverse-primary": "#ebbac7",
+                        "surface": "#fff8f8",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#342f30",
+                        "surface-container-lowest": "#ffffff",
+                        "just-mint": "#E8F5EE",
+                        "on-tertiary-fixed-variant": "#354c35",
+                        "on-primary-container": "#77515c",
+                        "inverse-on-surface": "#f8efef",
+                        "surface-dim": "#e1d8d9",
+                        "bg-warm": "#FAFAF8",
+                        "on-primary-fixed-variant": "#603d47",
+                        "surface-container": "#f5ecec",
+                        "surface-container-low": "#fbf1f2",
+                        "primary-fixed-dim": "#ebbac7",
+                        "on-surface": "#1e1b1b",
+                        "primary-container": "#f9c7d4",
+                        "secondary-container": "#e2dfde",
+                        "on-error": "#ffffff",
+                        "background": "#fff8f8",
+                        "birthday-pink": "#FDE8EF",
+                        "surface-bright": "#fff8f8",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary-deep": "#E8A0B4",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#7a545f",
+                        "grad-champagne": "#FDF3DC",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#cfeaca",
+                        "surface-container-high": "#efe6e7",
+                        "on-primary-fixed": "#2f121c",
+                        "on-tertiary-fixed": "#0a200d",
+                        "outline": "#817476",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-background": "#1e1b1b",
+                        "on-surface-variant": "#4f4446",
+                        "on-tertiary-container": "#496148",
+                        "on-secondary-fixed-variant": "#474746",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e9e0e1",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#636262"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "section-gap-lg": "8rem",
+                        "stack-gap": "1.5rem",
+                        "container-max": "1120px",
+                        "margin-mobile": "1.5rem",
+                        "section-gap-sm": "4rem",
+                        "gutter": "1rem"
+                    },
+                    fontFamily: {
+                        "hero-display-mobile": ["Playfair Display"],
+                        "label-caps": ["DM Mono"],
+                        "section-title": ["Playfair Display"],
+                        "body-lg": ["DM Sans"],
+                        "body-base": ["DM Sans"],
+                        "hero-display": ["Playfair Display"],
+                        "price-tag": ["DM Mono"],
+                        "card-title": ["Playfair Display"]
+                    },
+                    fontSize: {
+                        "hero-display-mobile": ["56px", { lineHeight: "1.2", fontWeight: "900" }],
+                        "label-caps": ["14px", { lineHeight: "1.0", letterSpacing: "0.1em", fontWeight: "500" }],
+                        "section-title": ["40px", { lineHeight: "1.2", fontWeight: "700" }],
+                        "body-lg": ["22px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "body-base": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "hero-display": ["112px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "900" }],
+                        "price-tag": ["12px", { lineHeight: "1.0", fontWeight: "400" }],
+                        "card-title": ["28px", { lineHeight: "1.3", fontWeight: "700" }]
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .clay-shadow {
+            box-shadow: 0 10px 30px -5px rgba(122, 84, 95, 0.1), 0 4px 10px -5px rgba(122, 84, 95, 0.05);
+        }
+        .clay-shadow-hover:hover {
+            box-shadow: 0 20px 40px -5px rgba(194, 24, 91, 0.15), 0 10px 20px -5px rgba(194, 24, 91, 0.1);
+            transform: translateY(-4px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, #FFF0F4 0%, #fff8f8 100%);
+        }
+        .bleed-text {
+            white-space: nowrap;
+        }
+        @media (min-width: 1280px) {
+            .bleed-text {
+                margin-right: -10%;
+            }
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-base overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-transparent sticky top-0 transition-all duration-300 backdrop-blur-md dark:bg-transparent z-50 py-4 w-full" id="main-nav">
+<div class="flex items-center px-margin-mobile md:px-section-gap-sm max-w-container-max mx-auto justify-center">
+<a class="font-hero-display-mobile text-card-title text-on-surface tracking-tighter" href="#">Crumbl</a>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="pt-20 pb-32 overflow-hidden relative flex items-center min-h-[600px]">
+<img alt="Cookies for every occasion" class="absolute inset-0 w-full h-full object-cover z-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHurRgYGj8B_BCtT9PsBS0xgC9cRn1-Fjh8cNvWP5ECXbfNC2XEfxJaCn8431s6Xa6aqnVovUc6c5O_IZpuHjU2FP1SOzLlZgodI8H2ZJsWLs_pWvCqEzRIFArCbDcvfRSLVaxtf8hZSR4VfCd7fXPuTbSl2XYH6uaBCSfPD6Fpzivyzku3tdSCZNmz7HbX_g0H52Wy4XzV6vvuc9Ss2wEWKpvzQKuUcMWs8mCLOJ02Ud4YN-ncqrCt5qIKx5oql9TIa83w-7yE493">
+<div class="absolute inset-0 bg-surface/85 z-0"></div>
+<div class="max-w-container-max w-full mx-auto px-margin-mobile relative z-10">
+<div class="max-w-2xl">
+<h1 class="font-hero-display-mobile md:font-hero-display text-hero-display-mobile md:text-hero-display text-on-surface bleed-text mb-6 z-50 relative">
+                    Cookies for<br>every occasion.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-md relative z-50">
+                    A new rotation every week. Fresh-baked daily.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 relative z-50">
+<a class="bg-accent-warm text-on-primary rounded-full px-8 py-3 text-center font-body-base font-bold hover:scale-105 transition-all duration-200 active:scale-95 clay-shadow" href="#">Order Now</a>
+<a class="border-2 border-accent-warm text-accent-warm bg-surface/50 backdrop-blur-sm rounded-full px-8 py-3 text-center font-body-base font-bold hover:bg-surface transition-all duration-200 active:scale-95" href="#menu">See This Week's Menu</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Weekly Menu -->
+<section class="py-section-gap-sm bg-surface-tinted" id="menu">
+<div class="max-w-container-max mx-auto px-margin-mobile">
+<h2 class="font-label-caps text-label-caps text-accent-warm mb-8">THIS WEEK'S FLAVOURS</h2>
+<div class="flex overflow-x-auto hide-scrollbar gap-6 pb-8 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0 md:grid md:grid-cols-4 snap-x">
+<!-- Card 1 -->
+<div class="min-w-[280px] md:min-w-0 bg-surface rounded-[24px] p-6 clay-shadow transition-all duration-300 clay-shadow-hover snap-start cursor-pointer flex flex-col group"><img alt="" class="w-full aspect-square object-cover rounded-xl mb-4 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuq2bvWsRH72TrWY35ZOSw-59dxyChojRJhRfS7kZtZoChL7Nk5V4v5cs9fW0D973_yhEKhnFeTNwqkrDpb5G6VoNU8nWJooVKHFGuDedalcSbPA98aS3SnTOTjlkbG9rLecIBmu1lDNPk9AERpccZdZ_xLUQrZ1weWIiXoFT_XzfiSnZnwOxPwiCF2cc05MkfJXKzZCX3P1dKAZ6rX6tS8IlBknt2GYkP8BjeJ143eubtgcs5c1uLiRDIHg7wgmjPqYyWa6lcyCUx"><h3 class="font-card-title text-card-title text-on-surface italic mb-2">Cookies &amp; Cream Grill-It Cookie</h3><p class="text-secondary text-body-base mb-4">A cookies &amp; cream skillet cookie topped with a swirl of chocolate cookies &amp; cream mousse, finished with a semi-sweet chocolate grill design and gummy bears on a skewer.</p><button class="mt-auto bg-accent-warm text-on-primary rounded-full px-6 py-2 text-center font-body-base font-bold hover:scale-105 transition-all duration-200 active:scale-95">View Profile</button></div>
+<!-- Card 2 -->
+<div class="min-w-[280px] md:min-w-0 bg-surface rounded-[24px] p-6 clay-shadow transition-all duration-300 clay-shadow-hover snap-start cursor-pointer flex flex-col group"><img alt="" class="w-full aspect-square object-cover rounded-xl mb-4 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk0siQFiZVl00qgklUFvUoJz2YGWiCTXeunVt_qixbg4D47Fjb7eUHt50jSLUJIU86dg48TN7CV7s1IUCbe7NUPQUKK7UEz_hMcKEiSYx5QpXIam9ILqwv64jmjVX5TnGrfmMDdE_YmmXzen7xKaMrIx59IuVfAMm_T8ZoUEm8R5Fl44Dxctv5tDrwkW5e79n4SlcxT6OZO2OWMlLlzseAb-MIuSVWyi1OvQ5TrDw_heCO8worI4h3vcpF9VuXp5QCjBSGjsm2WJ5J"><h3 class="font-card-title text-card-title text-on-surface italic mb-2">Pink Sugar Cookie</h3><p class="text-secondary text-body-base mb-4">A signature classic sugar cookie base that is both soft and buttery, generously topped with a smooth and silky pink swoop of our real almond frosting. This iconic treat delivers a nostalgic flavor profile that balances subtle sweetness with a rich, velvety finish.</p><button class="mt-auto bg-accent-warm text-on-primary rounded-full px-6 py-2 text-center font-body-base font-bold hover:scale-105 transition-all duration-200 active:scale-95">View Profile</button></div>
+<!-- Card 3 -->
+<div class="min-w-[280px] md:min-w-0 bg-surface rounded-[24px] p-6 clay-shadow transition-all duration-300 clay-shadow-hover snap-start cursor-pointer flex flex-col group"><img alt="" class="w-full aspect-square object-cover rounded-xl mb-4 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq0BGaEP_W2c7JbhViz9MhuAbGY6_IhjtYi7Utp-lrxtef5Hdx7gL0D8fYN6XS3LlevtyTyf0RKWkmTWkdwj0-jN09kxqMKKZkXDLjukeeBsqZFqmHUgkeVDjugi1_7Etg4Uy5A7SqnlWA8JAQLx8OZ5sCd0opxJsL7UaTDpBWTblV0TFVyFGwLdNtFqj1ONI15oNCcJSeoE2CRucZwlV5FW5nAjhEpruFDFoIN3b2b65E8SDKBGcNdtQnk-8eUiMiJJ6f6d-Drd_y"><h3 class="font-card-title text-card-title text-on-surface italic mb-2">Root Beer Float Cookie</h3><p class="text-secondary text-body-base mb-4">An innovative marbled vanilla bean and root beer cookie base that perfectly captures the effervescent spirit of a classic soda shop treat. It is expertly topped with a generous swirl of creamy vanilla bean and root beer mousse.</p><button class="mt-auto bg-accent-warm text-on-primary rounded-full px-6 py-2 text-center font-body-base font-bold hover:scale-105 transition-all duration-200 active:scale-95">View Profile</button></div>
+<!-- Card 4 -->
+<div class="min-w-[280px] md:min-w-0 bg-surface rounded-[24px] p-6 clay-shadow transition-all duration-300 clay-shadow-hover snap-start cursor-pointer flex flex-col group"><img alt="" class="w-full aspect-square object-cover rounded-xl mb-4 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2p0zuI3WLB45Tn7W2HsMNV2vrjxLqAkQHEo8kutm8UKIrRnhxCxUmYGfibPK_gGH-Yy6EAEMBDMAU9cLE0lLtEKzh7k5DDSp7JcSOXyGrurWtX-WUB2wODRIHqPspRoQz2cDkLiAmLcOMS58oGjk-r_SE8xN5w7tWfZPg-WThkIrb_GYSh9JUjbCAjKb8xQZHX0SnT5wXcM0sVOQ10ViYxS31iGe8XkVcgzamj6EChL09WSgIXcEXE7ZF6BPe8GO72LHUulFQf66y"><h3 class="font-card-title text-card-title text-on-surface italic mb-2">Everything But The Dad Jokes Cookie</h3><p class="text-secondary text-body-base mb-4">An original cookie packed with candy pieces and peanut butter chips, topped with a melted peanut butter pool and crunchy peanut butter-coated potato chips, and finished with pops of more candy pieces.</p><button class="mt-auto bg-accent-warm text-on-primary rounded-full px-6 py-2 text-center font-body-base font-bold hover:scale-105 transition-all duration-200 active:scale-95">View Profile</button></div>
+</div>
+</div>
+</section><section class="py-section-gap-sm bg-surface" id="experiences">
+<div class="max-w-container-max mx-auto px-margin-mobile">
+<div class="text-center mb-16">
+<h2 class="font-hero-display-mobile md:font-hero-display text-hero-display-mobile md:text-hero-display text-on-surface uppercase tracking-tighter mb-4">Crumbl Experiences</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Whether you're planning a massive corporate event, sending a gift, or earning rewards for yourself, we have tailored services to make every moment sweeter.</p>
+</div>
+<div class="flex flex-col gap-16">
+<!-- Row 1: Event Catering (Text Left, Image Right) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-1 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">Event Catering</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Professional catering services for events such as birthdays, weddings, and corporate gatherings with customizable dessert options. Make your next event unforgettable with a stunning spread of the world's best cookies.</p>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Event Catering" class="w-full aspect-video object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsgZJ0rvzemtZxpnsAzO57fbDVvAFXzqwB7kRJfFZv2PK9WoRFCK7MgjMaXVHvs8eDrFTQUF2QvZeMnjUbutU1ETJOayi9AohbgUEMtLB__dk45qRXCkcvjzxjmyjFliPu7t6yP0rRVzxC1yHlLwTuwJ89XGMUGarjIPkd0j51yhf22bjhKB_1P2hBYB_w10TuvH5RJlIyAtuYPU7o1H43JH1G-oiu0hsSrXPdh6Td_002EARvVDqHRaojcjdr2SVV9bgcXTNQhLy8">
+</div>
+</div>
+<!-- Row 2: Fresh Delivery (Image Left, Text Right) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-1 md:order-1">
+<img alt="Fresh Delivery" class="w-full aspect-square object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3cBncmsSstNO89jJNgQ4L4boR9XOc_igKqSOKHDcXp6MagRMQEESTydM0rU1HUo8Ihjiq_F4z_6Wc4KvHa9vzMXSvWSz2VY30Rak0DoUdHHY4n7oGAdARrmvaHUpcGTXvfthgnukxNziDhazQv1saQpB66fqVzNxfU3NznYnhuZJwdeBo6kPjFcHSjXOJXZ4fvZ6yYaG3mDEYrE9KA2XSc5Rw2duwmXUdX52vYkho6mKoD6dV_UWAM_xssUvl-D0qRKQc5_q8xsPe">
+</div>
+<div class="order-2 md:order-2 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">Fresh Delivery</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Door-to-door delivery service for fresh cookies and desserts ordered through our website or mobile app. Experiencing warm, gourmet cookies has never been easier or more convenient.</p>
+</div>
+</div>
+<!-- Row 3: Crumbl Rewards (Text Left, Image Right) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-1 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">Crumbl Rewards</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">A loyalty program that allows customers to earn 'Crumbs' on every purchase to unlock free menu items and exclusive member perks. Your love for cookies, rewarded.</p>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Crumbl Rewards" class="w-full aspect-square object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM788B0hNKENox_L73jXoF7aTUFPhbCMRZrD_kpQhNBZtX7OEudspq7mYE5MhxV4dCWIOA7rM2A4jj7t5wEUsRRvRB3g_E078VWasltLf47NbXyRwA3kxOJtaUEviOKiCl6LIYgyZVeVqM1G75o2VPL13lKrSrI1exqQwyhpeM2U4yxO1b_s7fiiU4sTt6dD03AWUpa4Fc6yegxcFQxUYOIYnKcH5xm_MBJcnBoNOdE5BsLKzTha6Syfg8hBtCz3BMOLUH8t45ytym">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call-to-Action Section -->
+<section class="py-24 bg-surface-tinted">
+<div class="max-w-container-max mx-auto px-margin-mobile text-center flex flex-col items-center">
+<h2 class="font-hero-display font-black text-4xl md:text-5xl text-on-surface mb-8 max-w-4xl mx-auto leading-tight">
+    Transform everyday cookie-eating into a shareable cultural event.
+</h2>
+<a class="border-2 border-accent-warm text-accent-warm bg-surface/50 backdrop-blur-sm rounded-full px-8 py-3 text-center font-body-base font-bold hover:bg-surface transition-all duration-200 active:scale-95" href="#menu">
+    See This Week's Menu
+</a>
+</div>
+</section>
+<section class="py-section-gap-sm bg-surface-tinted">
+<div class="max-w-container-max mx-auto px-margin-mobile">
+<h2 class="font-hero-display-mobile md:font-hero-display text-hero-display-mobile md:text-hero-display text-on-surface mb-10 text-center uppercase tracking-tighter">MOMENTS TO SHARE</h2>
+<div class="flex flex-col gap-16">
+<!-- Row 1: Image Left -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-1 md:order-1">
+<img alt="The Perfect Share" class="w-full aspect-square object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClwK2TaD8hlp1W_TKjwJMCnLOpO6deEQ5nBLDz8rlQ-8pctA6pfUIY6f2FjA01UpwzUWDLAF0Eygt5ryYg4G17RHuPbG37EBLeQ7uDgpKEX5DsyYwSLa9TrkNmtNApLdITX8SRUS5uPLvsVhezJrB-WFH3B2kypkO6B7YqvxvHOw83pnVTIoR2-B74jP9w8rMpxj_UnE4xd6Yx2be-q4JaVcw1F4eHi9gzcE9fBC0NtI4ZVTFiLwFamQTsprUMBbWkgboH4lk7l2aL">
+</div>
+<div class="order-2 md:order-2 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">The Perfect Share</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Our cookies are made for moments like these, designed specifically to bring people together. Each cookie is generously sized and crafted for sharing, making them the perfect centerpiece for any gathering or cozy night in. With our rotating weekly flavors, there's always a new variety to taste and discover with the ones you love most.</p>
+</div>
+</div>
+<!-- Row 2: Image Right -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-2">
+<img alt="Taste the Celebration" class="w-full aspect-square object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4h4p2IorulyEjMgH17_8HNq7OWL6UVd3u31xqkdt4zsp2XZzQ6ZoBBAs6oRjWn9P49F6TeHihGQOAebijBpZsTImlkoYtQl4imO_jXU7y3AZOyTjGD5XLTV_4xZjvJRvVWt4UxGy10rW5Q_51VidP8KrgdQkLJfznPQ8-2dhx9kpPAWF224CZ8XPp7vG3V7JQIdoaLVIKe4wM4wghfz6bKxyj3v25XXLnomrJTxgvnQDccaM5V5TbmZOPPlWklpZePM6vvfBhfdql">
+</div>
+<div class="order-1 md:order-1 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">Taste the Celebration</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">From birthdays to graduations or just because, we bring the party right to your front door. There's nothing quite like the thrill of seeing that iconic pink box arrive, filled with treats that elevate every special occasion. You'll love the joy of finding that one perfect flavor that matches your celebration and makes the moment truly unforgettable.</p>
+</div>
+</div>
+<!-- Row 3: Image Left -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-1 md:order-1">
+<img alt="Freshly Baked, Just for You" class="w-full aspect-square object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeUCtSVxYGztIG9lX3DFYCUhW8XD1RCNeaNiJtD4HmC_WU-CFo-FK8M5eGcaQT_OD86qbqKAscJ3YccR7a3UyBrcei99zoYdhPlFYXgxi5Zq7pOgaURyBh1xESE56j23ONQvt5LtN95V3l4pkJhPfWq4vOYgBW5aFs0cB1-UcQC2jEFM2fOuZX-jYC4kodXjLIGDZdpePtKFOQ_NlaQlsd4qbNN20TBNiRx7xfSfaF1v1yB5_N2_xuEKHxWWjh10-vJAei5JyijpgJ">
+</div>
+<div class="order-2 md:order-2 flex flex-col gap-4">
+<h3 class="font-card-title text-card-title text-on-surface">Freshly Baked, Just for You</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">Every cookie is baked from scratch in our open kitchen, where you can see the craft and care that goes into every batch. The irresistible aroma of fresh-baked treats fills the air as we commit to baking throughout the day for ultimate quality. We serve every cookie warm and ready to enjoy, ensuring that your first bite is always as perfect as the last.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<section class="py-section-gap-sm bg-surface" id="crumbl-cares">
+<div class="max-w-container-max mx-auto px-margin-mobile">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-1 flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-accent-warm uppercase">Mission Driven</span>
+<h2 class="font-hero-display-mobile md:font-hero-display text-hero-display-mobile md:text-hero-display text-on-surface uppercase tracking-tighter mb-4">Crumbl Cares</h2>
+<div class="flex flex-col gap-4">
+<p class="font-body-base text-body-base text-on-surface-variant">
+            At Crumbl, we believe that the joy of a warm cookie should extend far beyond our bakery doors. Our mission is to bring families and friends together over the world's best cookies, but it's also about supporting the communities that have welcomed us so warmly. Through our Crumbl Cares initiative, we partner with local organizations and first responders to provide moments of sweetness when they are needed most.
+          </p>
+<p class="font-body-base text-body-base text-on-surface-variant">
+            Whether it's delivering fresh-baked treats to fire base camps or supporting local school fundraisers, we are committed to being a force for good. Every pink box represents more than just a cookie; it's a symbol of our dedication to sharing love and gratitude with those who serve and strengthen our neighborhoods every single day.
+          </p>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Crumbl owners handing out cookies to firefighters" class="w-full aspect-video object-cover rounded-[24px] clay-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDduj1zOUMqiXmryLlqYfJyihAjcOQlCIZD_5IcDEdhrB6_q7xLH_Mc26b-RAAVsL58iRJ9HfF4Ld2l_dTNTCkQZdJhMMtGnn8-tQ5DXsJYAASNDoPk6x85BDAGZQrgoGSL9CBK4xbN5ZLfGMoaVd_hVjdfTX9jxCOKfMXN4y0ZIcVBCSj1tFaIKu7lT8XdQiKv_cT0MMOpURgnErzHal5weGgfCSgQrdXdrnL0HAASmzGZbajBPi-yC1ATvBH-IZxiurZR5Vppqgg6">
+</div>
+</div>
+</div>
+</section><footer class="bg-inverse-surface py-section-gap-sm px-margin-mobile w-full border-t border-outline-variant mt-section-gap-sm">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-gap max-w-container-max mx-auto text-center md:text-left">
+<div>
+<a class="font-hero-display-mobile text-card-title text-surface tracking-tighter block mb-4" href="#">Crumbl</a>
+<p class="font-body-base text-body-base text-surface-variant">© 2026 Crumbl Cookies Canada. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-surface-variant hover:text-surface transition-colors font-body-base text-body-base hover:text-primary-fixed" href="#">Privacy Policy</a>
+<a class="text-surface-variant hover:text-surface transition-colors font-body-base text-body-base hover:text-primary-fixed" href="#">Terms of Service</a>
+<a class="text-surface-variant hover:text-surface transition-colors font-body-base text-body-base hover:text-primary-fixed" href="#">Nutrition</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-surface-variant hover:text-surface transition-colors font-body-base text-body-base hover:text-primary-fixed" href="#">Contact Us</a>
+<a class="text-surface-variant hover:text-surface transition-colors font-body-base text-body-base hover:text-primary-fixed" href="#">Franchising</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple nav scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('bg-surface', 'shadow-md');
+                nav.classList.remove('bg-transparent', 'shadow-none');
+            } else {
+                nav.classList.remove('bg-surface', 'shadow-md');
+                nav.classList.add('bg-transparent', 'shadow-none');
+            }
+        });
+    </script>
+
+
+</body></html>
